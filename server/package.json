@@ -7,8 +7,8 @@
     "node": "24.x"
   },
   "scripts": {
-    "dev": "node init && node --watch server.js",
-    "start": "node init && node server.js",
+    "dev": "node --watch server.js",
+    "start": "node server.js",
     "test": "node --test config/*.test.js middleware/*.test.js routes/*.test.js services/*.test.js",
     "test:integration": "node scripts/runSystemQA.js",
     "test:supertest": "node scripts/runSupertestQA.js",
